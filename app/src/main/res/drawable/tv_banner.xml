@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep obsidian background -->
+    <path
+        android:fillColor="#0D1321"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle diagonal ambient accent panel -->
+    <path
+        android:fillColor="#131D31"
+        android:pathData="M185,0 L320,0 L320,180 L125,180 Z" />
+
+    <!-- Stylized TV screen frame on left -->
+    <path
+        android:fillColor="#162238"
+        android:strokeWidth="3.5"
+        android:strokeColor="#00D4FF"
+        android:pathData="M52,50 L114,50 C118.4,50 122,53.6 122,58 L122,110 C122,114.4 118.4,118 114,118 L52,118 C47.6,118 44,114.4 44,110 L44,58 C44,53.6 47.6,50 52,50 Z" />
+
+    <!-- TV stand base -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M67,125 L99,125 C100.7,125 102,126.3 102,128 C102,129.7 100.7,131 99,131 L67,131 C65.3,131 64,129.7 64,128 C64,126.3 65.3,125 67,125 Z" />
+
+    <!-- Play triangle inside TV frame -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M75,71 L97,84 L75,97 Z" />
+
+    <!-- Bold geometric "T" letter -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M150,58 H206 V72 H185 V122 H171 V72 H150 Z" />
+
+    <!-- Bold geometric "V" letter -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M214,58 H229 L243,103 L257,58 H272 L250,122 H236 Z" />
+
+    <!-- Live crimson indicator dot -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M286,65 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+
+    <!-- Bottom cyan accent stripe -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M0,174h320v6h-320z" />
+</vector>
